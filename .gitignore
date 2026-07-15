@@ -1,0 +1,27 @@
+# Python environments
+venv/
+.venv/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Local data and sensitive files
+candidate_job_role_dataset.csv
+chroma_langchain_db/
+*.sqlite3
+*.db
+
+# Local environment files
+.env
+.env.*
+
+# Jupyter / editor artifacts
+.ipynb_checkpoints/
+.vscode/
+
+# Logs
+*.log
